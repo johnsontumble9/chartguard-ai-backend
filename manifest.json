@@ -1,0 +1,10 @@
+{
+  "manifest_version": 3,
+  "name": "ChartGuard AI",
+  "version": "1.0",
+  "description": "AI chart analysis with fake breakout detection",
+  "permissions": ["tabs", "activeTab"],
+  "action": {
+    "default_popup": "popup.html"
+  }
+}
